@@ -1,0 +1,101 @@
+########################################
+# Swaylock - Deep Dark Nord / Teal
+########################################
+
+ignore-empty-password
+font=JetBrainsMono Nerd Font
+
+########################################
+# Clock
+########################################
+
+clock
+timestr=%R
+datestr=%A, %d %B
+
+########################################
+# Effects
+########################################
+
+screenshots
+
+fade-in=0.35
+
+effect-blur=32x4
+effect-scale=0.30
+
+########################################
+# Indicator
+########################################
+
+indicator
+indicator-radius=235
+indicator-thickness=16
+indicator-caps-lock
+
+separator-color=00000000
+
+########################################
+# Highlight Colors
+########################################
+
+key-hl-color=88c0d0ff
+bs-hl-color=bf616aff
+
+caps-lock-key-hl-color=ebcb8bff
+caps-lock-bs-hl-color=bf616aff
+
+########################################
+# Center Background
+########################################
+
+inside-color=0f1419dd
+inside-clear-color=0f1419dd
+inside-caps-lock-color=0f1419dd
+inside-ver-color=0f1419dd
+inside-wrong-color=0f1419dd
+
+########################################
+# Rings
+########################################
+
+ring-color=88c0d0cc
+ring-clear-color=ebcb8bcc
+ring-caps-lock-color=ebcb8bcc
+ring-ver-color=a3be8ccc
+ring-wrong-color=bf616acc
+
+########################################
+# Ring Line
+########################################
+
+line-color=00000000
+
+line-clear-color=ebcb8bff
+line-caps-lock-color=ebcb8bff
+line-ver-color=a3be8cff
+line-wrong-color=bf616aff
+
+########################################
+# Text
+########################################
+
+text-color=e5e9f0ff
+
+text-clear-color=ebcb8bff
+
+text-ver-color=a3be8cff
+
+text-wrong-color=bf616aff
+
+disable-caps-lock-text
+
+text-caps-lock-color=ebcb8bff
+
+########################################
+# Optional Indicator Labels
+########################################
+
+show-failed-attempts
+
+indicator-idle-visible
